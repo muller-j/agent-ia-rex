@@ -3,5 +3,38 @@
     // Nom de l'agent à utiliser par défaut
     "default_agent": "plan",
     // Fichiers toujours injectés dans le contexte
-    "instructions": []
+    "instructions": [],
+    "permission": {
+        "read": {
+            "*backup*": "deny",
+            "backup/**": "deny",
+            "**/backup/**": "deny",
+            "**\\backup\\**": "deny"
+        },
+        "edit": {
+            "*backup*": "deny",
+            "backup/**": "deny",
+            "**/backup/**": "deny",
+            "**\\backup\\**": "deny"
+        },
+        "list": {
+            "*backup*": "deny",
+            "backup/**": "deny",
+            "**/backup/**": "deny",
+            "**\\backup\\**": "deny"
+        },
+        "glob": {
+            "*backup*": "deny",
+            "backup/**": "deny",
+            "**/backup/**": "deny",
+            "**\\backup\\**": "deny"
+        },
+        "bash": {
+            "*backup*": "deny",
+            "backup/**": "deny",
+            "**/backup/**": "deny",
+            "**\\backup\\**": "deny",
+            "*Get-Content*": "deny"
+        }
+    }
 }
